@@ -95,3 +95,30 @@ The Hash Map provides fast average contact retrieval, while Merge Sort provides 
 Bubble Sort is less efficient for larger lists because its running time grows quadratically.
 
 Overall, the combination of these algorithms helps the application manage and search contacts efficiently as the amount of data increases.
+
+
+## Practical Performance Comparison
+
+Merge Sort and Bubble Sort were tested using the performance_test.py program. Both algorithms were given datasets of the same sizes, containing randomly generated numbers. Each algorithm was run three times for each dataset, and the average execution time was recorded.
+
+### Performance Results
+
+| Number of items | Merge Sort (seconds) | Bubble Sort (seconds) |
+|---:|---:|---:|
+| 100 | 0.000090 | 0.000330 |
+| 500 | 0.000522 | 0.008392 |
+| 1,000 | 0.001138 | 0.035522 |
+| 2,000 | 0.002638 | 0.147034 |
+| 4,000 | 0.006017 | 0.655980 |
+
+### Analysis of Results
+
+The results show that Merge Sort was faster than Bubble Sort for every dataset size tested. As the number of items increased, the difference in execution time became much larger.
+
+For 4,000 items, Merge Sort took approximately 0.006 seconds, while Bubble Sort took approximately 0.656 seconds. This means Bubble Sort took around 109 times longer.
+
+These results support the theoretical time complexities. Merge Sort has a time complexity of O(n log n), while Bubble Sort has a time complexity of O(n²). Merge Sort is therefore more suitable for larger datasets.
+
+### Limitations
+
+The execution times depend on the computer and the conditions under which the tests were performed. The results represent one set of practical measurements and may vary on different computers.
