@@ -89,3 +89,17 @@ The custom Hash Map, sorting algorithms, searching functions, interactive menu a
 The latest automated test result was 15 passed.
 
 The application currently stores contacts in memory while it is running, rather than saving them permanently to a database or file.
+
+
+## Performance Testing and Final Documentation
+
+- Created `performance_test.py` to compare Merge Sort and Bubble Sort.
+- Tested both algorithms using datasets of 100, 500, 1,000, 2,000 and 4,000 items.
+- Ran each algorithm three times for each dataset size and calculated the average execution time.
+- Found that Merge Sort was significantly faster than Bubble Sort as the dataset size increased.
+- Committed and pushed the performance testing file to GitHub.
+- Added the practical performance results and analysis to the Big O Analysis and Test Plan and Results Wiki pages.
+
+### Outcome
+
+The performance comparison provided practical evidence supporting the theoretical time complexities of both sorting algorithms.
