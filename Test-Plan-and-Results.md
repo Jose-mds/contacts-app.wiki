@@ -81,3 +81,32 @@ The warning came from a third-party pytest plugin and did not cause any of the a
 The testing process helped identify problems during development. For example, an earlier test found that the phone validation accepted letters in phone numbers. The validation code was corrected, and the test passed afterwards.
 
 Overall, the automated and manual tests provided evidence that the main features of the Contacts App work as expected.
+
+
+## Performance Testing
+
+Performance testing was carried out to compare Merge Sort and Bubble Sort using the performance_test.py program.
+
+Both algorithms were tested with the same randomly generated datasets. Each algorithm was run three times for each dataset size, and the average execution time was recorded.
+
+### Performance Test Results
+
+| Number of items | Merge Sort (seconds) | Bubble Sort (seconds) |
+|---:|---:|---:|
+| 100 | 0.000090 | 0.000330 |
+| 500 | 0.000522 | 0.008392 |
+| 1,000 | 0.001138 | 0.035522 |
+| 2,000 | 0.002638 | 0.147034 |
+| 4,000 | 0.006017 | 0.655980 |
+
+### Performance Test Outcome
+
+Merge Sort was faster than Bubble Sort across all dataset sizes. The difference became greater as the number of items increased.
+
+At 4,000 items, Merge Sort took approximately 0.006 seconds, compared with approximately 0.656 seconds for Bubble Sort.
+
+This practical test supports the expected time complexities of O(n log n) for Merge Sort and O(n²) for Bubble Sort.
+
+### Testing Limitations
+
+Execution times can vary depending on the computer and other processes running at the time. The results should therefore be treated as measurements from this particular test rather than fixed performance figures.
